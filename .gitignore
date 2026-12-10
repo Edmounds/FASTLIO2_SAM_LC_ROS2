@@ -1,0 +1,25 @@
+# ROS 2 colcon build artifacts
+build/
+install/
+log/
+
+# CMake / compilation artifacts
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+*.o
+*.a
+*.so
+
+# Map and trajectory outputs
+*.pcd
+pose_log.txt
+
+# Editor / OS files
+.vscode/
+.idea/
+.clangd/
+*~
+.DS_Store
